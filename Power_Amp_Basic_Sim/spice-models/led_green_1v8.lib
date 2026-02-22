@@ -1,0 +1,24 @@
+**************************************
+* Green LED SPICE Model
+* Approx. Vf ≈ 1.8 V @ 10 mA
+* Generic LED model for ngspice
+* 
+* At ~10 mA:
+* Exponential term ≈ 1.71 V
+* Series resistance adds ≈ 0.09 V
+* Total ≈ 1.8 V
+* 
+* You can tweak:
+* RS → affects slope at higher currents
+* N → shifts forward voltage curve
+**************************************
+
+.model LED_GRN D (IS=1e-20
++ N=1.6
++ RS=8.8
++ CJO=20p
++ TT=100n
++ BV=5
++ IBV=10u)
+
+* End of file
